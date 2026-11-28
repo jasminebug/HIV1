@@ -1,0 +1,2 @@
+panel,drug,n_isolates,n_resistant,prevalence,n_features,n_clusters,cutoff,cutoff_source
+NNRTI,RPV,183,86,0.46994535519125685,55,101,2.0,PhenoSense

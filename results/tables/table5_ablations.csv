@@ -1,0 +1,7 @@
+ablation,setting,AUROC,Brier,ECE,mean_isolates,mean_features
+mixture encoding,drop_mixed,0.910 ± 0.080,0.098 ± 0.041,0.041 ± 0.017,539.4,97.1
+mixture encoding,first_only,0.934 ± 0.085,0.081 ± 0.048,0.027 ± 0.016,1300.7,233.4
+mixture encoding,multi_hot,0.937 ± 0.078,0.080 ± 0.047,0.029 ± 0.017,1300.7,269.9
+feature set,major-DRM features,0.911 ± 0.071,0.087 ± 0.039,0.027 ± 0.026,1300.7,17.6
+feature set,all mutations,0.946 ± 0.053,0.076 ± 0.040,0.027 ± 0.020,1300.7,229.2
+feature set,major-DRM count (baseline),0.886 ± 0.062,0.193 ± 0.049,0.215 ± 0.101,1300.7,0.0

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "CARE-HIV: calibrated, abstaining and knowledge-concordant prediction of HIV-1 antiretroviral susceptibility"
+message: "If you use this software or the derived results, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Kaur
+    given-names: Jasmine
+    email: jasminekaur@shooliniuniversity.com
+    affiliation: "Yogananda School of AI, Computers and Data Science, Shoolini University, Solan, India"
+  - family-names: Gupta
+    given-names: Gaurav
+    email: solan.gaurav@gmail.com
+    affiliation: "Yogananda School of AI, Computers and Data Science, Shoolini University, Solan, India"
+  - family-names: Raj
+    given-names: Alok
+    email: alokraj2027@gmail.com
+    affiliation: "Yogananda School of AI, Computers and Data Science, Shoolini University, Solan, India"
+license: MIT
+repository-code: "https://github.com/jasminebug/care-hiv"

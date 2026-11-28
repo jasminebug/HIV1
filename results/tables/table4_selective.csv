@@ -1,0 +1,5 @@
+panel,full_coverage_error_pct,error_at_90pct_coverage,error_at_80pct_coverage,error_at_70pct_coverage,coverage_at_5pct_error,coverage_at_10pct_error
+PI,7.8,4.39,2.34,1.34,91.19,98.79
+NRTI,11.45,8.33,6.13,4.43,76.55,90.64
+NNRTI,15.37,12.49,10.52,9.33,56.5,74.43
+All,10.7,7.5,5.42,4.15,78.6,90.66

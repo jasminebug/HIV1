@@ -1,0 +1,149 @@
+{
+  "total_isolate_drug_pairs": 183,
+  "n_drugs": 1,
+  "median_features": 55.0,
+  "per_drug_auroc_mean": 0.9456,
+  "per_drug_auroc_min": 0.7743,
+  "per_drug_auroc_max": 0.9861,
+  "per_drug_auroc_min_drug": "RPV",
+  "per_drug_auroc_max_drug": "LPV",
+  "n_drugs_auroc_above_090": 14,
+  "LR_uncalibrated_auroc": 0.9485,
+  "LR_uncalibrated_ece": 0.0395,
+  "LR_uncalibrated_brier": 0.0759,
+  "LR_uncalibrated_cov5": 0.8008,
+  "LR_platt_auroc": 0.9479,
+  "LR_platt_ece": 0.0351,
+  "LR_platt_brier": 0.0757,
+  "LR_platt_cov5": 0.7936,
+  "LR_isotonic_auroc": 0.9456,
+  "LR_isotonic_ece": 0.0273,
+  "LR_isotonic_brier": 0.0762,
+  "LR_isotonic_cov5": 0.786,
+  "RF_uncalibrated_auroc": 0.9468,
+  "RF_uncalibrated_ece": 0.0905,
+  "RF_uncalibrated_brier": 0.0878,
+  "RF_uncalibrated_cov5": 0.7824,
+  "RF_platt_auroc": 0.9469,
+  "RF_platt_ece": 0.0308,
+  "RF_platt_brier": 0.0778,
+  "RF_platt_cov5": 0.7893,
+  "RF_isotonic_auroc": 0.9437,
+  "RF_isotonic_ece": 0.0286,
+  "RF_isotonic_brier": 0.0787,
+  "RF_isotonic_cov5": 0.7896,
+  "HGB_uncalibrated_auroc": 0.9337,
+  "HGB_uncalibrated_ece": 0.0314,
+  "HGB_uncalibrated_brier": 0.0819,
+  "HGB_uncalibrated_cov5": 0.7709,
+  "HGB_platt_auroc": 0.9333,
+  "HGB_platt_ece": 0.0333,
+  "HGB_platt_brier": 0.0817,
+  "HGB_platt_cov5": 0.7682,
+  "HGB_isotonic_auroc": 0.9285,
+  "HGB_isotonic_ece": 0.0316,
+  "HGB_isotonic_brier": 0.0833,
+  "HGB_isotonic_cov5": 0.7638,
+  "baseline_auroc": 0.8856,
+  "baseline_ece": 0.2148,
+  "baseline_cov5": 0.3127,
+  "baseline_balacc": 0.6334,
+  "split_optimism_LR": 0.0008,
+  "split_optimism_RF": 0.0034,
+  "split_optimism_HGB": 0.0089,
+  "selective": {
+    "PI": {
+      "panel": "PI",
+      "full_coverage_error_pct": 7.8,
+      "error_at_90pct_coverage": 4.39,
+      "error_at_80pct_coverage": 2.34,
+      "error_at_70pct_coverage": 1.34,
+      "coverage_at_5pct_error": 91.19,
+      "coverage_at_10pct_error": 98.79
+    },
+    "NRTI": {
+      "panel": "NRTI",
+      "full_coverage_error_pct": 11.45,
+      "error_at_90pct_coverage": 8.33,
+      "error_at_80pct_coverage": 6.13,
+      "error_at_70pct_coverage": 4.43,
+      "coverage_at_5pct_error": 76.55,
+      "coverage_at_10pct_error": 90.64
+    },
+    "NNRTI": {
+      "panel": "NNRTI",
+      "full_coverage_error_pct": 15.37,
+      "error_at_90pct_coverage": 12.49,
+      "error_at_80pct_coverage": 10.52,
+      "error_at_70pct_coverage": 9.33,
+      "coverage_at_5pct_error": 56.5,
+      "coverage_at_10pct_error": 74.43
+    },
+    "All": {
+      "panel": "All",
+      "full_coverage_error_pct": 10.7,
+      "error_at_90pct_coverage": 7.5,
+      "error_at_80pct_coverage": 5.42,
+      "error_at_70pct_coverage": 4.15,
+      "coverage_at_5pct_error": 78.6,
+      "coverage_at_10pct_error": 90.66
+    }
+  },
+  "mix_auroc": {
+    "drop_mixed": 0.9105,
+    "first_only": 0.934,
+    "multi_hot": 0.9373
+  },
+  "mix_n": {
+    "drop_mixed": 539.4,
+    "first_only": 1300.7,
+    "multi_hot": 1300.7
+  },
+  "feature_major_auroc": 0.9107,
+  "concordance": {
+    "major_drm": {
+      "precision_at_5": 0.633,
+      "precision_at_10": 0.472,
+      "recall_at_20": 0.399,
+      "enrichment_at_10": 7.69,
+      "rank_auc": 0.723
+    },
+    "major_drm_NNRTI": {
+      "precision_at_5": 0.75,
+      "precision_at_10": 0.425,
+      "rank_auc": 0.78
+    },
+    "major_drm_NRTI": {
+      "precision_at_5": 0.9,
+      "precision_at_10": 0.75,
+      "rank_auc": 0.734
+    },
+    "major_drm_PI": {
+      "precision_at_5": 0.375,
+      "precision_at_10": 0.287,
+      "rank_auc": 0.685
+    },
+    "sdrm": {
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.633,
+      "recall_at_20": 0.387,
+      "enrichment_at_10": 6.94,
+      "rank_auc": 0.743
+    },
+    "sdrm_NNRTI": {
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.525,
+      "rank_auc": 0.762
+    },
+    "sdrm_NRTI": {
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.833,
+      "rank_auc": 0.798
+    },
+    "sdrm_PI": {
+      "precision_at_5": 0.65,
+      "precision_at_10": 0.538,
+      "rank_auc": 0.693
+    }
+  }
+}
